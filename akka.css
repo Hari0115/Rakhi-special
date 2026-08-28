@@ -1,0 +1,1255 @@
+/* =========================================
+   BASIC RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #4b2636;
+    background: #fff5f8;
+    overflow-x: hidden;
+}
+
+button {
+    font-family: inherit;
+    border: none;
+    cursor: pointer;
+}
+
+
+/* =========================================
+   ALL PAGES
+========================================= */
+
+.page {
+    width: 100%;
+    min-height: 100vh;
+}
+
+
+/* =========================================
+   BACK ARROW
+========================================= */
+
+.back-button {
+    position: fixed;
+
+    top: 25px;
+    left: 25px;
+
+    width: 55px;
+    height: 55px;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.9);
+
+    color: #9c2851;
+
+    font-size: 32px;
+
+    font-weight: bold;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    box-shadow:
+        0 8px 25px rgba(156, 40, 81, 0.2);
+
+    z-index: 10000;
+
+    transition:
+        transform 0.25s ease,
+        background 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.back-button:hover {
+
+    transform:
+        scale(1.12)
+        translateX(-3px);
+
+    background: #ffe0eb;
+
+    box-shadow:
+        0 12px 30px rgba(156, 40, 81, 0.3);
+}
+
+.back-button:active {
+
+    transform:
+        scale(0.92);
+
+}
+
+
+/* =========================================
+   PAGE 1 - WELCOME
+========================================= */
+
+.welcome-page {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    min-height: 100vh;
+
+    padding: 30px;
+
+    background:
+
+        radial-gradient(
+            circle at 20% 20%,
+            #ffd1df,
+            transparent 30%
+        ),
+
+        radial-gradient(
+            circle at 80% 80%,
+            #ffc5d8,
+            transparent 30%
+        ),
+
+        linear-gradient(
+            135deg,
+            #ffdde1,
+            #ee9ca7
+        );
+}
+
+.floating-hearts {
+
+    font-size: 35px;
+
+    margin-bottom: 25px;
+
+    animation:
+        floating 2s infinite;
+}
+
+.small-text {
+
+    font-size: 18px;
+
+    margin-bottom: 15px;
+}
+
+.welcome-page h1 {
+
+    font-family: Georgia, serif;
+
+    font-size:
+        clamp(
+            55px,
+            10vw,
+            100px
+        );
+
+    color: #7b1e3a;
+
+    margin-bottom: 20px;
+}
+
+.welcome-text {
+
+    font-size: 22px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   MAIN BUTTON
+========================================= */
+
+.main-button {
+
+    margin-top: 30px;
+
+    padding: 16px 32px;
+
+    border-radius: 50px;
+
+    background: #d6336c;
+
+    color: white;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    box-shadow:
+        0 10px 25px
+        rgba(214, 51, 108, 0.3);
+
+    transition: 0.3s;
+}
+
+.main-button:hover {
+
+    transform:
+        translateY(-5px)
+        scale(1.04);
+}
+
+
+/* =========================================
+   NEXT BUTTON
+========================================= */
+
+.next-button {
+
+    margin-top: 30px;
+
+    padding:
+        16px 35px;
+
+    font-size: 18px;
+}
+
+
+/* =========================================
+   PAGE 2 - NOTE
+========================================= */
+
+.note-page {
+
+    display: none;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    min-height: 100vh;
+
+    padding: 80px 8%;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #fff0f5,
+            #ffe0eb
+        );
+}
+
+.note-page h2 {
+
+    font-family: Georgia, serif;
+
+    font-size: 42px;
+
+    color: #9c2851;
+
+    margin-bottom: 30px;
+}
+
+.note-card {
+
+    width: 100%;
+
+    max-width: 700px;
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 15px 40px #e2cbd3;
+
+    font-size: 18px;
+
+    line-height: 1.8;
+}
+
+.note-card p {
+
+    margin-bottom: 18px;
+}
+
+.note-card h3 {
+
+    color: #d6336c;
+
+    font-size: 25px;
+
+    margin-top: 20px;
+}
+
+
+/* =========================================
+   SORRY BUTTON
+========================================= */
+
+.funny-question {
+
+    margin-top: 35px;
+
+    font-size: 20px;
+
+    line-height: 1.7;
+}
+
+.sorry-area {
+
+    position: relative;
+
+    width: 100%;
+
+    max-width: 900px;
+
+    height: 150px;
+
+    margin:
+        25px auto 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    overflow: visible;
+}
+
+#sorryButton {
+
+    position: relative;
+
+    z-index: 10;
+
+    padding:
+        15px 30px;
+
+    border-radius: 40px;
+
+    background: #d6336c;
+
+    color: white;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+#sorryButton:hover {
+
+    box-shadow:
+        0 10px 25px
+        rgba(214, 51, 108, 0.35);
+}
+
+#sorryMessage {
+
+    min-height: 30px;
+
+    margin-top: 15px;
+
+    font-weight: bold;
+
+    color: #d6336c;
+}
+
+
+/* =========================================
+   PAGE 3 - MEMORY
+========================================= */
+
+.memory-page {
+
+    display: none;
+
+    min-height: 100vh;
+
+    padding:
+        90px 5%;
+
+    text-align: center;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #fff7fa,
+            #ffe8ef
+        );
+}
+
+.memory-page > h2 {
+
+    font-family: Georgia, serif;
+
+    font-size: 48px;
+
+    color: #9c2851;
+
+    margin-bottom: 15px;
+}
+
+.memory-page > p {
+
+    font-size: 19px;
+
+    line-height: 1.7;
+
+    margin-bottom: 60px;
+}
+
+
+/* =========================================
+   MEMORY GALLERY
+========================================= */
+
+.memory-gallery {
+
+    width: 100%;
+
+    max-width: 1450px;
+
+    margin:
+        60px auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 45px;
+}
+
+.memory-card {
+
+    background: white;
+
+    border-radius: 28px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 15px 40px #dfd1d6;
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.memory-card:hover {
+
+    transform:
+        translateY(-12px)
+        scale(1.02);
+
+    box-shadow:
+        0 25px 50px #d8c4cc;
+}
+
+.memory-card img {
+
+    width: 100%;
+
+    height: 450px;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+.memory-card h3 {
+
+    font-size: 23px;
+
+    margin:
+        22px 15px 10px;
+
+    color: #9c2851;
+}
+
+.memory-card p {
+
+    padding:
+        0 25px 28px;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   SPECIAL NOTE
+========================================= */
+
+.special-note {
+
+    width: 100%;
+
+    max-width: 850px;
+
+    margin:
+        100px auto;
+
+    padding: 55px;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #ffe1eb,
+            #fff0f5
+        );
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 15px 40px #dfcbd2;
+
+    line-height: 1.9;
+
+    text-align: center;
+}
+
+.special-note h2 {
+
+    color: #9c2851;
+
+    font-family: Georgia, serif;
+
+    font-size: 38px;
+
+    margin-bottom: 30px;
+}
+
+.special-note p {
+
+    font-size: 20px;
+
+    margin-bottom: 25px;
+}
+
+.special-note h3 {
+
+    color: #d6336c;
+
+    font-size: 29px;
+
+    margin:
+        30px 0;
+}
+
+
+/* =========================================
+   YES / NO AREA
+========================================= */
+
+.rakhi-question {
+
+    min-height: 500px;
+
+    position: relative;
+
+    padding:
+        80px 20px;
+
+    text-align: center;
+}
+
+.rakhi-question h2 {
+
+    color: #9c2851;
+
+    font-size: 35px;
+
+    margin-bottom: 35px;
+}
+
+.answer-area {
+
+    position: relative;
+
+    min-height: 220px;
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 30px;
+
+    overflow: visible;
+}
+
+.answer-area button {
+
+    padding:
+        16px 30px;
+
+    border-radius: 35px;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.no-button {
+
+    background: #777;
+
+    color: white;
+
+    position: relative;
+}
+
+.yes-button {
+
+    background: #d6336c;
+
+    color: white;
+
+    box-shadow:
+        0 10px 25px
+        rgba(214, 51, 108, 0.25);
+}
+
+.yes-button:hover {
+
+    transform:
+        scale(1.08);
+}
+
+#yesMessage {
+
+    margin-top: 30px;
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    color: #d6336c;
+}
+
+
+/* =========================================
+   PAGE 4 - GIFTS
+========================================= */
+
+.gift-page {
+
+    display: none;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    min-height: 100vh;
+
+    width: 100%;
+
+    padding:
+        100px 5%;
+
+    text-align: center;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #fff0f5,
+            #ffe1eb
+        );
+}
+
+.gift-page h2 {
+
+    font-family: Georgia, serif;
+
+    font-size: 48px;
+
+    color: #9c2851;
+
+    margin-bottom: 20px;
+}
+
+.gift-page > p {
+
+    font-size: 20px;
+
+    line-height: 1.7;
+
+    margin-bottom: 60px;
+}
+
+
+/* =========================================
+   GIFT BOXES
+========================================= */
+
+.gift-container {
+
+    width: 100%;
+
+    max-width: 1200px;
+
+    margin:
+        80px auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 65px;
+}
+
+.gift-box {
+
+    width: 270px;
+
+    height: 270px;
+
+    margin: 0 auto;
+
+    border-radius: 35px;
+
+    background: white;
+
+    font-size: 125px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    box-shadow:
+        0 18px 45px #ddcdd3;
+
+    transition:
+        transform 0.4s ease,
+        background 0.4s ease;
+}
+
+.gift-box:hover {
+
+    transform:
+        translateY(-18px)
+        rotate(5deg)
+        scale(1.08);
+
+    background: #ffe0eb;
+}
+
+.gift-box:active {
+
+    transform:
+        scale(0.92);
+}
+
+
+/* =========================================
+   GIFT RESULT
+========================================= */
+
+#giftResult {
+
+    display: none;
+
+    width: 100%;
+
+    max-width: 850px;
+
+    margin:
+        60px auto;
+
+    padding: 45px;
+
+    background: white;
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 15px 40px #dfcbd2;
+
+    font-size: 30px;
+
+    line-height: 1.6;
+
+    font-weight: bold;
+
+    color: #9c2851;
+}
+
+
+/* =========================================
+   PAGE 5 - FINAL
+========================================= */
+
+.final-page {
+
+    display: none;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    min-height: 100vh;
+
+    padding: 40px;
+
+    background:
+
+        radial-gradient(
+            circle at 20% 20%,
+            #ffd0df,
+            transparent 30%
+        ),
+
+        radial-gradient(
+            circle at 80% 80%,
+            #ffc5d8,
+            transparent 30%
+        ),
+
+        linear-gradient(
+            135deg,
+            #ee9ca7,
+            #ffdde1
+        );
+}
+
+.final-hearts {
+
+    font-size: 35px;
+
+    animation:
+        floating 2s infinite;
+}
+
+.final-page h1 {
+
+    font-family: Georgia, serif;
+
+    font-size:
+        clamp(
+            40px,
+            7vw,
+            70px
+        );
+
+    color: #7b1e3a;
+
+    margin:
+        30px 0;
+}
+
+.final-page p {
+
+    font-size: 22px;
+
+    margin: 7px;
+}
+
+.final-message {
+
+    margin-top: 30px;
+
+    padding: 30px;
+
+    max-width: 700px;
+
+    font-size: 20px;
+
+    line-height: 1.8;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.65
+        );
+
+    border-radius: 25px;
+}
+
+
+/* =========================================
+   FLOATING ANIMATION
+========================================= */
+
+@keyframes floating {
+
+    0% {
+        transform:
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            translateY(-15px);
+    }
+
+    100% {
+        transform:
+            translateY(0);
+    }
+}
+
+
+/* =========================================
+   HEART ANIMATION
+========================================= */
+
+.heart-animation {
+
+    position: fixed;
+
+    z-index: 9999;
+
+    pointer-events: none;
+
+    font-size: 25px;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .memory-gallery {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .memory-card img {
+
+        height: 400px;
+    }
+
+    .gift-container {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .gift-box {
+
+        width: 230px;
+
+        height: 230px;
+
+        font-size: 105px;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    /* BACK BUTTON */
+
+    .back-button {
+
+        top: 15px;
+
+        left: 15px;
+
+        width: 45px;
+
+        height: 45px;
+
+        font-size: 27px;
+    }
+
+
+    /* WELCOME */
+
+    .welcome-page {
+
+        padding: 25px;
+    }
+
+    .welcome-page h1 {
+
+        font-size: 48px;
+    }
+
+    .welcome-text {
+
+        font-size: 18px;
+    }
+
+    .floating-hearts {
+
+        font-size: 28px;
+    }
+
+
+    /* NOTE */
+
+    .note-page {
+
+        padding:
+            70px 20px;
+    }
+
+    .note-page h2 {
+
+        font-size: 32px;
+
+        margin-top: 30px;
+    }
+
+    .note-card {
+
+        padding: 25px;
+
+        font-size: 16px;
+    }
+
+
+    /* SORRY */
+
+    .sorry-area {
+
+        height: 220px;
+
+        max-width: 100%;
+    }
+
+    #sorryButton {
+
+        font-size: 15px;
+
+        padding:
+            14px 22px;
+    }
+
+
+    /* MEMORY */
+
+    .memory-page {
+
+        padding:
+            70px 15px;
+    }
+
+    .memory-page > h2 {
+
+        font-size: 32px;
+
+        margin-top: 25px;
+    }
+
+    .memory-page > p {
+
+        font-size: 17px;
+    }
+
+    .memory-gallery {
+
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+
+        margin-top: 50px;
+    }
+
+    .memory-card img {
+
+        height: 420px;
+    }
+
+
+    /* SPECIAL NOTE */
+
+    .special-note {
+
+        padding:
+            35px 22px;
+
+        margin-top: 80px;
+    }
+
+    .special-note h2 {
+
+        font-size: 30px;
+    }
+
+    .special-note p {
+
+        font-size: 17px;
+    }
+
+
+    /* YES / NO */
+
+    .rakhi-question {
+
+        padding:
+            60px 15px;
+
+        min-height: 500px;
+    }
+
+    .rakhi-question h2 {
+
+        font-size: 28px;
+    }
+
+    .answer-area {
+
+        min-height: 250px;
+
+        flex-direction: column;
+
+        gap: 25px;
+    }
+
+
+    /* GIFTS */
+
+    .gift-page {
+
+        padding:
+            70px 15px;
+    }
+
+    .gift-page h2 {
+
+        font-size: 32px;
+
+        margin-top: 25px;
+    }
+
+    .gift-page > p {
+
+        font-size: 17px;
+    }
+
+    .gift-container {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        gap: 35px;
+
+        margin-top: 50px;
+    }
+
+    .gift-box {
+
+        width: 160px;
+
+        height: 160px;
+
+        font-size: 80px;
+
+        border-radius: 25px;
+    }
+
+    #giftResult {
+
+        padding: 25px;
+
+        font-size: 21px;
+    }
+
+
+    /* FINAL */
+
+    .final-page {
+
+        padding: 25px;
+    }
+
+    .final-page h1 {
+
+        font-size: 38px;
+    }
+
+    .final-page p {
+
+        font-size: 18px;
+    }
+
+    .final-message {
+
+        padding: 20px;
+
+        font-size: 17px;
+    }
+}
+
+
+/* =========================================
+   VERY SMALL PHONES
+========================================= */
+
+@media (max-width: 380px) {
+
+    .gift-container {
+
+        grid-template-columns: 1fr;
+    }
+
+    .gift-box {
+
+        width: 180px;
+
+        height: 180px;
+
+        font-size: 85px;
+    }
+
+    .memory-card img {
+
+        height: 350px;
+    }
+}
